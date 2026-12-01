@@ -32,17 +32,16 @@ I created [Manques](https://manques.app/) around a simple idea: everyday moments
 **[Download on the App Store](https://apps.apple.com/fr/app/manques/id6761126845)** &nbsp;·&nbsp; **[Explore Manques](https://manques.app/)**  
 iOS available · Android coming soon
 
+
 ## Technologies
 
 - **Languages:** Swift, Kotlin, Java, TypeScript, Python
 - **Mobile:** SwiftUI, UIKit, Jetpack Compose
-- **Frontend:** React, Next.js, Tailwind CSS, Redux Toolkit
+- **Frontend:** React, Next.js, Tailwind CSS
 - **Backend:** Spring Boot, Django, Node.js
-- **Databases:** PostgreSQL, MySQL, SQLite
-- **Cloud:** Firebase, Supabase, AWS S3
+- **Databases:** PostgreSQL, MySQL
+- **Infrastructure:** Docker, Nginx, AWS S3, Firebase, Supabase
 - **Networking:** WebRTC, Socket.IO, Netty
-- **Game Development:** Nukkit
-- **DevOps:** Docker, Nginx
 
 ## Beyond the code
 
