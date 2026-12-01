@@ -35,15 +35,14 @@ iOS available · Android coming soon
 ## Technologies
 
 - **Languages:** Swift, Kotlin, Java, TypeScript, Python
-- **iOS:** SwiftUI, UIKit, AVFoundation, WidgetKit, StoreKit, SceneKit
-- **Android:** Jetpack Compose, Kotlin Coroutines, Media3
-- **Frontend:** React, Next.js, Tailwind CSS, Redux Toolkit, Framer Motion
-- **Backend & Real-time:** Spring Boot, Django, Node.js, Socket.IO, WebRTC
+- **Mobile:** SwiftUI, UIKit, Jetpack Compose
+- **Frontend:** React, Next.js, Tailwind CSS, Redux Toolkit
+- **Backend:** Spring Boot, Django, Node.js
 - **Databases:** PostgreSQL, MySQL, SQLite
-- **Cloud & Storage:** Firebase, Supabase, S3
-- **Game Development & Networking:** Nukkit, Netty
+- **Cloud:** Firebase, Supabase, AWS S3
+- **Networking:** WebRTC, Socket.IO, Netty
+- **Game Development:** Nukkit
 - **DevOps:** Docker, Nginx
-- **Testing:** JUnit, Mockito, Puppeteer
 
 ## Beyond the code
 
