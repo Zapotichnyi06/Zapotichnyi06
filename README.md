@@ -19,7 +19,7 @@ I'm Roman, a software engineer based in France. I build mobile and web applicati
 
 My focus is on thoughtful interfaces, reliable app behavior, and taking products from an idea to something people can use.
 
-## Manques
+## Featured project · Manques
 
 **My own social app for iOS and Android, built to help people stay close across distance.**
 
@@ -29,8 +29,12 @@ I created [Manques](https://manques.app/) around a simple idea: everyday moments
 - **Keep the conversation going** — direct messages, voice messages, and quick notes.
 - **Make memories together** — Daily Moments and Duo Shot experiences with friends.
 
-**[Download on the App Store](https://apps.apple.com/fr/app/manques/id6761126845)** &nbsp;·&nbsp; **[Explore Manques](https://manques.app/)**  
-iOS available · Android coming soon
+My work spans product and interface design, native mobile development, backend APIs, real-time communication, and the product website. The case study covers the experience, technology choices, and engineering challenges; the application source code remains private.
+
+**[View the portfolio case study →](https://github.com/Zapotichnyi06/manques-showcase)**
+
+[Download on the App Store](https://apps.apple.com/fr/app/manques/id6761126845) &nbsp;·&nbsp; [Explore Manques](https://manques.app/)<br />
+iOS available · Android in development
 
 
 ## Technologies
