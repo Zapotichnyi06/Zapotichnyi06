@@ -17,11 +17,9 @@
 
 I'm Roman, a software engineer based in France. I build mobile and web applications, with work spanning native iOS development, full-stack web products, and Java tools for Minecraft Bedrock servers.
 
-My focus is on thoughtful interfaces, reliable app behavior, and taking products from an idea to something people can use.
-
 ## Featured project · Manques
 
-**My own social app for iOS and Android, built to help people stay close across distance.**
+**My own social app for iOS and Android.**
 
 I created [Manques](https://manques.app/) around a simple idea: everyday moments make relationships feel closer. It brings sharing and conversation into one place:
 
