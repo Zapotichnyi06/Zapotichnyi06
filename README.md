@@ -19,17 +19,9 @@ I'm Roman, a software engineer based in France. I build mobile and web applicati
 
 My focus is on thoughtful interfaces, reliable app behavior, and taking products from an idea to something people can use.
 
-## Featured project · Manques
+## Manques
 
 **My own social app for iOS and Android, built to help people stay close across distance.**
-
-<p align="center">
-  <a href="https://github.com/Zapotichnyi06/manques-showcase">
-    <img src="https://raw.githubusercontent.com/Zapotichnyi06/manques-showcase/main/assets/moment-2.webp" alt="An evening by the Eiffel Tower, shared on Manques" width="220" />
-    <img src="https://raw.githubusercontent.com/Zapotichnyi06/manques-showcase/main/assets/moment-3.webp" alt="A cat by a shop window, shared on Manques" width="220" />
-    <img src="https://raw.githubusercontent.com/Zapotichnyi06/manques-showcase/main/assets/moment-4.webp" alt="A forest walk, shared on Manques" width="220" />
-  </a>
-</p>
 
 I created [Manques](https://manques.app/) around a simple idea: everyday moments make relationships feel closer. It brings sharing and conversation into one place:
 
@@ -37,12 +29,8 @@ I created [Manques](https://manques.app/) around a simple idea: everyday moments
 - **Keep the conversation going** — direct messages, voice messages, and quick notes.
 - **Make memories together** — Daily Moments and Duo Shot experiences with friends.
 
-My work spans product and interface design, native mobile development, backend APIs, real-time communication, and the product website. The case study covers the experience, technology choices, and engineering challenges; the application source code remains private.
-
-**[View the portfolio case study →](https://github.com/Zapotichnyi06/manques-showcase)**
-
-[Download on the App Store](https://apps.apple.com/fr/app/manques/id6761126845) &nbsp;·&nbsp; [Explore Manques](https://manques.app/)<br />
-iOS available · Android in development
+**[Download on the App Store](https://apps.apple.com/fr/app/manques/id6761126845)** &nbsp;·&nbsp; **[Explore Manques](https://manques.app/)**  
+iOS available · Android coming soon
 
 
 ## Technologies
