@@ -41,6 +41,8 @@ I work on Android reverse engineering, including research on the Standoff 2 clie
 
 **Stack:** C/C++, Swift/AppKit, Python, ADB, Android NDK, CMake, KittyMemoryEx, and KernelPatch.
 
+**[Explore the Standoff 2 reverse engineering case study →](https://github.com/Zapotichnyi06/standoff2-showcase)** — architecture, component responsibilities, recovery behavior, and validation notes.
+
 ## Technologies
 
 - **Languages:** Swift, Kotlin, Java, TypeScript, Python, C, C++
