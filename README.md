@@ -35,9 +35,15 @@ My work spans product and interface design, native mobile development, backend A
 iOS available · Android in development
 
 
+## Android Reverse Engineering
+
+I work on Android reverse engineering, including research on the Standoff 2 client and its anti-cheat mechanisms. I built Device Bridge, combining a macOS controller, an Android ARM64 helper, and a Linux kernel module.
+
+**Stack:** C/C++, Swift/AppKit, Python, ADB, Android NDK, CMake, KittyMemoryEx, and KernelPatch.
+
 ## Technologies
 
-- **Languages:** Swift, Kotlin, Java, TypeScript, Python
+- **Languages:** Swift, Kotlin, Java, TypeScript, Python, C, C++
 - **Mobile:** SwiftUI, UIKit, Jetpack Compose
 - **Frontend:** React, Next.js, Tailwind CSS
 - **Backend:** Spring Boot, Django, Node.js
